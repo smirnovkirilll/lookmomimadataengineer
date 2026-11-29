@@ -1,4 +1,4 @@
-import { titleLinkRenderer, initGrid } from "../gridkit/utils.js";
+import { titleLinkRenderer, initGrid, countLinkClicks } from "../gridkit/utils.js";
 
 
 const columns = [
@@ -38,17 +38,17 @@ const rowClassRules = {
 };
 
 
-const { filterInput } = initGrid(document.getElementById("page"), {
+const page = document.getElementById("page");
+// drop the "Loading…" placeholder of index.html
+page.replaceChildren();
+
+
+initGrid(page, {
     columns,
     rowClassRules,
-    dataUrl: "data/curated_list.json",
+    // absolute: the data lives in object storage, apart from wherever the site is served
+    dataUrl: "https://storage.yandexcloud.net/lookmomimadataengineer/data/latest.json",
 });
 
 
-document.addEventListener('keydown', function(event) {
-    if (event.key === '/') {
-        filterInput.setSelectionRange(0, filterInput.value.length);
-        filterInput.focus();
-        event.preventDefault();
-    }
-});
+countLinkClicks(page);

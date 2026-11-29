@@ -8,7 +8,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- AG-GRID -->
     <link rel="stylesheet" href="gridkit/additional.css" />
-    <script type="text/javascript" src="gridkit/ag-grid-community.min.js"></script>
+    <!-- defer: the page shows while ~0.5 MB of ag-grid loads -->
+    <script type="text/javascript" defer src="gridkit/ag-grid-community.min.js"></script>
 </head>
 <body class="body">
 
@@ -17,7 +18,8 @@
 <div class="subtitle">
     Curated must-read/must-watch/must-learn list on Data Landscape (ETL-tools, concepts, etc.)
 </div>
-<div id="page"></div>
+<!-- until ag-grid and the table script are here -->
+<div id="page">Loading…</div>
 <script type="module" src="pages/curated_list.js"></script>
 
 
@@ -28,5 +30,8 @@
 </div>
 
 
+<!-- GOATCOUNTER: skips localhost on its own -->
+<script data-goatcounter="https://smirnovkirilll.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

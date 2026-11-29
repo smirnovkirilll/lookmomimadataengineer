@@ -1,0 +1,49 @@
+# build the site and publish it to github pages
+
+name: deployToPages
+
+on:
+  push:
+    branches: [ "main" ]
+    paths:
+      - 'website/**'
+      - '.github/scripts/build.sh'
+      - '.github/workflows/deploy-pages.yaml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# one deployment at a time; a queued one waits instead of cancelling a running one
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout
+      uses: actions/checkout@v4
+
+    - name: Build
+      env:
+        SITE_SRC: website
+        GRIDKIT_REPO: ${{ vars.GRIDKIT_REPO }}
+        AG_GRID_URL: ${{ vars.AG_GRID_URL }}
+        AG_GRID_TARGET_PATH: ${{ vars.AG_GRID_TARGET_PATH }}
+      run: .github/scripts/build.sh "$RUNNER_TEMP/site"
+
+    - name: Upload
+      uses: actions/upload-pages-artifact@v3
+      with:
+        path: ${{ runner.temp }}/site
+
+    - name: Deploy
+      id: deployment
+      uses: actions/deploy-pages@v4
