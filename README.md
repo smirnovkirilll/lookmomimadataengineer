@@ -1,6 +1,6 @@
 # Curated must-read/must-watch/must-learn list on Data Landscape (ETL-tools, concepts, etc)
 
-Hello everyone! My name is Kirill, [I'm a data engineer](https://www.linkedin.com/in/smirnovkirilll/) with about 10 years of experience in this field, and here is my list of some data engineering topics. I will be glad if this list helps you navigate or at least is interesting to you.
+Hello everyone! My name is Kirill, [I'm a data engineer](https://www.linkedin.com/in/smirnovkirilll/) with about 10 years of experience in this field (my other projects are on [GitHub](https://github.com/smirnovkirilll)), and here is my list of some data engineering topics. I will be glad if this list helps you navigate or at least is interesting to you.
 
 
 &nbsp;
@@ -38,7 +38,7 @@ Hello everyone! My name is Kirill, [I'm a data engineer](https://www.linkedin.co
 - [Designing Data-Intensive Applications (Martin Kleppmann)](https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1449373321)
 - [Методы и системы обработки больших данных (Иван Пузыревский)](https://www.youtube.com/playlist?list=PL-_cKNuVAYAVJJRItmIfqft4HtAmaNgB4)
 - one also should [understand expectations](https://gopractice.ru/skills/data_analysts_levels) for engineers of different grades (article is about analysts, but it's so good and can easily be projected on engineers, so I can strongly recommend it)
-  - little bit more on levels:
+  - a little bit more on levels:
     - [brief review](https://www.levels.fyi/blog/swe-level-framework.html) on software engineer levels (by levels.fyi)
     - [unnecessarily detailed](https://github.com/avito-tech/playbook/blob/master/developer-profile.md) set of developers profiles. as for me, this is more corporate nonsense than helping someone progress. but if ignore that part on performance review, it still could be useful for self-development (by avito)
 
@@ -51,9 +51,9 @@ Hello everyone! My name is Kirill, [I'm a data engineer](https://www.linkedin.co
 
 &nbsp;
 > [!IMPORTANT]
-> # [list itself](https://lookmomimadataengineer.website.yandexcloud.net/)
+> # [list itself](https://smirnovkirilll.github.io/lookmomimadataengineer/)
 
 
 &nbsp;
 ### Contact me
-I do already have a permanent job, but if you believe I can help with your project, feel free to contact me on [Linkedin](https://www.linkedin.com/in/smirnovkirilll). At the very least, perhaps I could recommend another DWH specialist I have worked with and who might be able to help you.
+I do already have a permanent job, but if you believe I can help with your project, feel free to contact me on [LinkedIn](https://www.linkedin.com/in/smirnovkirilll). At the very least, perhaps I could recommend another DWH specialist I have worked with and who might be able to help you.

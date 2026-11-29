@@ -88,9 +88,10 @@ main() {
 
     rm -rf "$site"
     mkdir -p "$site"
-    # pages runs everything through jekyll unless told not to, and jekyll
-    # drops paths starting with an underscore. Put first, it also marks the
-    # directory as a build for check_out_dir, even if this one fails halfway
+    # marks the directory as a build for check_out_dir, even if this one fails
+    # halfway. Also keeps jekyll off, though that matters only for pages
+    # published from a branch: a deploy by actions skips jekyll anyway, and
+    # upload-pages-artifact leaves dotfiles out
     touch "$site/.nojekyll"
     copy_sources "$src" "$site"
     add_gridkit "$site"
